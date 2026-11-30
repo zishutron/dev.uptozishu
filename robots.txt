@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /auth/
+Allow: /privacy/
+Allow: /terms/
+
+Sitemap: https://dev.uptozishu.zishuai.cloud/sitemap.xml
